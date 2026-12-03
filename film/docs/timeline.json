@@ -1,0 +1,106 @@
+{
+  "note": "Dark film 5 (plan 2026-11-17, music audio/dark_film_v7.wav from frame 1): ONE film clock = music clock. Film frame m = 1 + round(24 t), 1906 frames = 79.417 s. open: CAD opening (dark_scene.py, continuous spline OPEN_KEYS), rendered to 22.47 s for the dissolve into footage A at 21.57 s. footage: real firing shots A/B/C (cuts below, compose_dark.py). explode..hero: one continuous camera spline MAIN_KEYS (dark_scene.py); close/hero take the model state from the process scene (map / s0-s1). Previous: timeline_v4.json (film 4), timeline_v1-v3.json.",
+  "fps": 24,
+  "frames": 1906,
+  "beats": {
+    "first_lift": 10.258,
+    "bass_in": 18.6,
+    "hit": 21.57,
+    "fade_out": 72.19
+  },
+  "shots": [
+    {
+      "id": "open",
+      "t0": 0,
+      "t1": 21.6,
+      "kind": "custom"
+    },
+    {
+      "id": "footage",
+      "t0": 21.6,
+      "t1": 28.123,
+      "kind": "2d"
+    },
+    {
+      "id": "explode",
+      "t0": 28.123,
+      "t1": 41.224,
+      "kind": "custom"
+    },
+    {
+      "id": "tour",
+      "t0": 41.224,
+      "t1": 55.516,
+      "kind": "custom"
+    },
+    {
+      "id": "numbers",
+      "t0": 55.516,
+      "t1": 65.044,
+      "kind": "custom"
+    },
+    {
+      "id": "close",
+      "t0": 65.044,
+      "t1": 69.808,
+      "kind": "scene",
+      "map": [
+        [
+          65.044,
+          60.6
+        ],
+        [
+          69.808,
+          62
+        ]
+      ]
+    },
+    {
+      "id": "hero",
+      "t0": 69.808,
+      "t1": 79.417,
+      "kind": "scene",
+      "s0": 86.4,
+      "s1": 96
+    }
+  ],
+  "footage": {
+    "source": "inputs/testing.mp4",
+    "fps": 30,
+    "frames_dir": "work/chamber_process/intro/src_fire",
+    "cuts": [
+      {
+        "shot": "A",
+        "t0": 20.97,
+        "t1": 24.55,
+        "src0": 57.0,
+        "zoom": [
+          1.0,
+          1.16
+        ]
+      },
+      {
+        "shot": "S",
+        "t0": 24.55,
+        "t1": 28.6,
+        "dir": "work/chamber_process/intro/src",
+        "fps": 24,
+        "flip": true,
+        "tau_end": 7.875
+      }
+    ],
+    "dissolve_in": [
+      20.97,
+      21.57
+    ],
+    "dissolve_out": [
+      28.123,
+      28.6
+    ],
+    "centre_px": [
+      1070,
+      545
+    ],
+    "note": "User 2026-11-17: A (dark end-on, your first photo) fully in on the 21.57 s beat, then the original side view through P3 (flipped and pushed as in film 4; tau_end = source second the CAD side match was made on), then back to the CAD. A crop: thruster face (white disc, about 650 px) at centre_px; zoom = crop scale at the start and end of the cut."
+  }
+}

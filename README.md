@@ -19,6 +19,7 @@ Open hardware design of a stainless-steel high-vacuum test chamber for electric 
 | `drawings/` | Part drawings (PDF): geometry, overall dimensions, hole callouts and machining notes |
 | `images/` | Renders and annotated design figures used in this README |
 | `media/high_vacuum_chamber_showcase.mp4` | Showcase video |
+| `film/` | Python scripts and tools that made the showcase video (Blender + Pillow), MIT License |
 | `LICENSE` | CERN-OHL-P-2.0 |
 
 ## Design overview
