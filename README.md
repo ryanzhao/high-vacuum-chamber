@@ -9,7 +9,9 @@ Open hardware design of a stainless-steel high-vacuum test chamber for electric 
 
 ## Video
 
-[media/high_vacuum_chamber_showcase.mp4](media/high_vacuum_chamber_showcase.mp4): a showcase animation of the chamber. It was made from an earlier design revision, so some ports and details differ from the R12 CAD below.
+https://github.com/user-attachments/assets/dd3b6aa4-9749-4171-a8e1-b9591046bed1
+
+A showcase animation of the chamber (720p above; full 1080p file: [media/high_vacuum_chamber_showcase.mp4](media/high_vacuum_chamber_showcase.mp4)). It was made from an earlier design revision, so some ports and details differ from the R12 CAD below.
 
 ## Contents
 
